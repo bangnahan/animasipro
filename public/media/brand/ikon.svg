@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-label="animasipro">
+<g fill="#2D5BFF">
+  <rect x="28"  y="58"  width="96" height="17" rx="8.5"/>
+  <rect x="28"  y="111" width="69" height="17" rx="8.5"/>
+  <rect x="28"  y="164" width="42" height="17" rx="8.5"/>
+  <rect x="146" y="58"  width="22" height="123" rx="11"/>
+  <path d="M188 58 L230 119.5 L188 181 Z"/>
+</g>
+</svg>
